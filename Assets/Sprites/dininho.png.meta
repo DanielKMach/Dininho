@@ -1,0 +1,1488 @@
+fileFormatVersion: 2
+guid: 2027a72573908094db11bf37d3052e25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4128315893676233649
+    second: dininho2_0
+  - first:
+      213: -6009617909918141862
+    second: dininho2_1
+  - first:
+      213: 1687977954869757967
+    second: dininho2_2
+  - first:
+      213: -3622428002179513558
+    second: dininho2_3
+  - first:
+      213: -8978731707035660781
+    second: dininho2_4
+  - first:
+      213: -2028718204476192273
+    second: dininho2_5
+  - first:
+      213: -5846048887697715759
+    second: dininho2_6
+  - first:
+      213: -3324883814572816168
+    second: dininho2_7
+  - first:
+      213: 911511852015306500
+    second: dininho2_8
+  - first:
+      213: -7327889893633818718
+    second: dininho2_9
+  - first:
+      213: 5362671599202507745
+    second: dininho2_10
+  - first:
+      213: 3227328007119459285
+    second: dininho2_11
+  - first:
+      213: 5465826553700932899
+    second: dininho2_12
+  - first:
+      213: -5074986378813704243
+    second: dininho2_13
+  - first:
+      213: -1557536449231463929
+    second: dininho2_14
+  - first:
+      213: -1289577730665219008
+    second: dininho2_15
+  - first:
+      213: 2289489808065641054
+    second: dininho2_16
+  - first:
+      213: -7613292627997737069
+    second: dininho2_17
+  - first:
+      213: 5283500678506335952
+    second: dininho2_18
+  - first:
+      213: 623471594229804645
+    second: dininho2_19
+  - first:
+      213: 5445356164937785850
+    second: dininho2_20
+  - first:
+      213: -3240930193631592831
+    second: dininho2_21
+  - first:
+      213: -6225078125626425491
+    second: dininho2_22
+  - first:
+      213: 3143324701497233430
+    second: dininho2_23
+  - first:
+      213: -5570087698442590083
+    second: dininho2_24
+  - first:
+      213: 6209469387322302530
+    second: dininho2_25
+  - first:
+      213: 4171005635471313316
+    second: dininho2_26
+  - first:
+      213: -2430553293327510067
+    second: dininho2_27
+  - first:
+      213: 7831749156252414443
+    second: dininho2_28
+  - first:
+      213: -2027223735417195973
+    second: dininho2_29
+  - first:
+      213: -7225415027883165823
+    second: dininho2_30
+  - first:
+      213: 2068031912003096709
+    second: dininho2_31
+  - first:
+      213: 6685152352448541420
+    second: dininho2_32
+  - first:
+      213: -932861410870083827
+    second: dininho2_33
+  - first:
+      213: 1616302126450211073
+    second: dininho2_34
+  - first:
+      213: 8894087594525157459
+    second: dininho2_35
+  - first:
+      213: 5656482141112376320
+    second: dininho2_36
+  - first:
+      213: -420065481498773227
+    second: dininho2_37
+  - first:
+      213: 1925742214628645202
+    second: dininho2_38
+  - first:
+      213: -2444583997279071951
+    second: dininho2_39
+  - first:
+      213: 4239244136636998619
+    second: dininho2_40
+  - first:
+      213: 3532901551308850828
+    second: dininho2_41
+  - first:
+      213: -279637637793944274
+    second: dininho2_42
+  - first:
+      213: 8810671711386909066
+    second: dininho2_43
+  - first:
+      213: -4474296036479135031
+    second: dininho2_44
+  - first:
+      213: 287303675350757218
+    second: dininho2_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dininho2_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 50
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3db2bbe69ba4930800000000000000
+      internalID: 4128315893676233649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 84
+        width: 48
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52f08be95c899ca0800000000000000
+      internalID: -6009617909918141862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: passaro0
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 58
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08c3b4b107ec6710800000000000000
+      internalID: 1687977954869757967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto0
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 63
+        width: 17
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2389a9acec8abdc0800000000000000
+      internalID: -3622428002179513558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto_duplo0
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 48
+        width: 49
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e4a947513256380800000000000000
+      internalID: -8978731707035660781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto_duplo1
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 48
+        width: 49
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe904d8aa8b88d3e0800000000000000
+      internalID: -2028718204476192273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto_duplo2
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 48
+        width: 51
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddc535a289aedea0800000000000000
+      internalID: -5846048887697715759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_7
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 57
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d801f069c3abd1d0800000000000000
+      internalID: -3324883814572816168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_8
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 57
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4074ee3333756ac00800000000000000
+      internalID: 911511852015306500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_9
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 57
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aff7c077fa1e4a90800000000000000
+      internalID: -7327889893633818718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_10
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 57
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb9a8528690c6a40800000000000000
+      internalID: 5362671599202507745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_11
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 57
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3560e29b5c9cc20800000000000000
+      internalID: 3227328007119459285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_12
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 57
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ddd399a448adb40800000000000000
+      internalID: 5465826553700932899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_13
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 57
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7fcd2e6c60299b0800000000000000
+      internalID: -5074986378813704243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_14
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ad5d20ad4826ae0800000000000000
+      internalID: -1557536449231463929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_15
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cf17de2ef7a1ee0800000000000000
+      internalID: -1289577730665219008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_16
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 86
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a31a6a9d6e5cf10800000000000000
+      internalID: 2289489808065641054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_17
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f381911b6285690800000000000000
+      internalID: -7613292627997737069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_18
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dec7e8bfd3c25940800000000000000
+      internalID: 5283500678506335952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_19
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e2d959c1407a800800000000000000
+      internalID: 623471594229804645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_20
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1a99ec49ac19b40800000000000000
+      internalID: 5445356164937785850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_21
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e30caf827e503d0800000000000000
+      internalID: -3240930193631592831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_22
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f7bf63d641c99a0800000000000000
+      internalID: -6225078125626425491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_23
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610147679255f9b20800000000000000
+      internalID: 3143324701497233430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_24
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d786e86ffb213b2b0800000000000000
+      internalID: -5570087698442590083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_25
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240220332877c2650800000000000000
+      internalID: 6209469387322302530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_26
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a98b6ac68362e930800000000000000
+      internalID: 4171005635471313316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_27
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5de8748a0f44ed0800000000000000
+      internalID: -2430553293327510067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_28
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 86
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1f36cfc56ffac60800000000000000
+      internalID: 7831749156252414443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_29
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32b73ad0caddd3e0800000000000000
+      internalID: -2027223735417195973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_30
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 86
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1873144605b2abb90800000000000000
+      internalID: -7225415027883165823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_31
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580dd1b211023bc10800000000000000
+      internalID: 2068031912003096709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_32
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2ff0525ae66cc50800000000000000
+      internalID: 6685152352448541420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_33
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 73
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f3b644d7fcd03f0800000000000000
+      internalID: -932861410870083827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho_idle
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109f5c078324e6610800000000000000
+      internalID: 1616302126450211073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_35
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35861e85b852e6b70800000000000000
+      internalID: 8894087594525157459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho_run0
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c185bb98cdf7e40800000000000000
+      internalID: 5656482141112376320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho_run1
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519bcd09ba0ab2af0800000000000000
+      internalID: -420065481498773227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho_dead0
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2591ae7575c99ba10800000000000000
+      internalID: 1925742214628645202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho_dead1
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13193927ec7131ed0800000000000000
+      internalID: -2444583997279071951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho_crouch0
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 51
+        width: 59
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3e760f412d4da30800000000000000
+      internalID: 4239244136636998619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 33
+        width: 1202
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86c0382e33670130800000000000000
+      internalID: 3532901551308850828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_42
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 0
+        width: 182
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d667dcc078e1cf0800000000000000
+      internalID: -279637637793944274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_43
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89bcc59d3bc54a70800000000000000
+      internalID: 8810671711386909066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_44
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c219bde57b18e1c0800000000000000
+      internalID: -4474296036479135031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho2_45
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f22f7ab25bcf300800000000000000
+      internalID: 287303675350757218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dininho_crouch1
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 51
+        width: 59
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d02a614c24a09543ae0cbf88ad7c6d3
+      internalID: -1348256796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: passaro1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 58
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01db635203abcee4c849833dbecc12f8
+      internalID: 1680482071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto1
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 63
+        width: 17
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 011b9ab0c74b1574eb8e8df4cd844182
+      internalID: 1664065222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 63
+        width: 17
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90cd69fed4822914cad95539c7238fa2
+      internalID: 2128119576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto3
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 63
+        width: 17
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3a3960b2cebc524092c7c66850244e6
+      internalID: 818126904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto4
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 63
+        width: 17
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb7ca109dd9ecca44880aba3338333fd
+      internalID: 529758553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cacto5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 63
+        width: 17
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cd8af3cfe2d3d44c9c6b84289bea359
+      internalID: -2095513947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a5e562ec5573dfd408f6b3017074e521
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cacto0: -3622428002179513558
+      cacto1: 1664065222
+      cacto2: 2128119576
+      cacto3: 818126904
+      cacto4: 529758553
+      cacto5: -2095513947
+      cacto_duplo0: -8978731707035660781
+      cacto_duplo1: -2028718204476192273
+      cacto_duplo2: -5846048887697715759
+      dininho2_0: 4128315893676233649
+      dininho2_1: -6009617909918141862
+      dininho2_10: 5362671599202507745
+      dininho2_11: 3227328007119459285
+      dininho2_12: 5465826553700932899
+      dininho2_13: -5074986378813704243
+      dininho2_14: -1557536449231463929
+      dininho2_15: -1289577730665219008
+      dininho2_16: 2289489808065641054
+      dininho2_17: -7613292627997737069
+      dininho2_18: 5283500678506335952
+      dininho2_19: 623471594229804645
+      dininho2_20: 5445356164937785850
+      dininho2_21: -3240930193631592831
+      dininho2_22: -6225078125626425491
+      dininho2_23: 3143324701497233430
+      dininho2_24: -5570087698442590083
+      dininho2_25: 6209469387322302530
+      dininho2_26: 4171005635471313316
+      dininho2_27: -2430553293327510067
+      dininho2_28: 7831749156252414443
+      dininho2_29: -2027223735417195973
+      dininho2_30: -7225415027883165823
+      dininho2_31: 2068031912003096709
+      dininho2_32: 6685152352448541420
+      dininho2_33: -932861410870083827
+      dininho2_35: 8894087594525157459
+      dininho2_42: -279637637793944274
+      dininho2_43: 8810671711386909066
+      dininho2_44: -4474296036479135031
+      dininho2_45: 287303675350757218
+      dininho2_7: -3324883814572816168
+      dininho2_8: 911511852015306500
+      dininho2_9: -7327889893633818718
+      dininho_0: 1925742214628645202
+      dininho_crouch0: 4239244136636998619
+      dininho_crouch1: -1348256796
+      dininho_dead0: 1925742214628645202
+      dininho_dead1: -2444583997279071951
+      dininho_idle: 1616302126450211073
+      dininho_run0: 5656482141112376320
+      dininho_run1: -420065481498773227
+      ground: 3532901551308850828
+      passaro0: 1687977954869757967
+      passaro1: 1680482071
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
