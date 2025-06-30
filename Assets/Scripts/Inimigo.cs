@@ -5,12 +5,12 @@ public class Inimigo : MonoBehaviour
 {
     [SerializeField] float _velocidade = 1f;
     [SerializeField] float _altura = 0f;
-    [SerializeField] int _dano = 50;
+    [SerializeField] int _damage = 50;
     [SerializeField] float _tempoDesaparecer = 5f;
 
     Rigidbody2D _rigidbody;
 
-    public int Dano => _dano;
+    public int Dano => _damage;
 
     public float Velocidade
     {
